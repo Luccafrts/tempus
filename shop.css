@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+
+.logo {
+    position: relative;
+    top: -50px;
+    left: 45%;
+    height: 200px;
+    width: 200px;
+}
+
+
+.header {
+    width: 35%;
+    height: 40px;
+    position: relative;
+    left: 32%;
+    top: -70px;
+    border-top: 1px solid #8B8B8B;
+    border-bottom: 1px solid #8B8B8B;
+}
+
+
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 5px;
+}
+
+
+
+.navbar a {
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+a:hover {
+    color: #C48B21;
+    transition: .4s;
+}
+
+.fodasse {
+    color: #C48B21;
+}
+
+
+
+
+.carrinho {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #8B8B8B;
+    position: relative;
+    left: 67%;
+    top: -110px;
+}
+
+
+
+#pesquisa {
+    width: 450px;
+
+    input {
+        width: 450px;
+        height: 35px;
+        position: relative;
+        right: 550px;
+        top: 25px;
+
+    }
+
+    div {
+        margin-top: -10px;
+        margin-left: -100px;
+        width: 35px;
+        height: 35px;
+        border: 1px solid #8B8B8B;
+        border-left: 0;
+    }
+
+}
+
+
+
+#login {
+    width: 100px;
+    height: 40px;
+    position: relative;
+    left: 75%;
+    top: -150px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+}
+
+.div1 {
+    grid-row: span 2 / span 2;
+}
+
+a {
+    color: black;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+
+
+
+
+.shop {
+
+    width: 130px;
+    height: 55px;
+    position: relative;
+    top: -80px;
+    left: 470px;
+    border-bottom: 1px solid #8B8B8B;
+    font-size: 28px;
+    font-weight: 500;
+    padding-top: 20px;
+}
+
+.loja {
+    position: relative;
+    left: 30%;
+    width: 791px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 108px;
+
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        line-height: 0.2;
+
+    }
+
+
+    img {
+        width: 190px;
+        height: 286px;
+
+
+    }
+
+
+
+    .div1 {
+        grid-column-start: 1;
+        grid-row-start: 1;
+    }
+
+    .div2 {
+        grid-column-start: 2;
+        grid-row-start: 2;
+    }
+
+    .div3 {
+        grid-column-start: 2;
+        grid-row-start: 1;
+    }
+
+    .div4 {
+        grid-column-start: 3;
+        grid-row-start: 1;
+    }
+
+    .div5 {
+        grid-column-start: 3;
+        grid-row-start: 2;
+    }
+
+    .div6 {
+        grid-column-start: 3;
+        grid-row-start: 3;
+    }
+
+    .div7 {
+        grid-column-start: 2;
+        grid-row-start: 3;
+    }
+
+    .div8 {
+        grid-column-start: 1;
+        grid-row-start: 3;
+    }
+
+    .div9 {
+        grid-column-start: 1;
+        grid-row-start: 2;
+    }
+}
+
+footer {
+    width: 100%;
+    height: 142px;
+    background-color: #ffffff;
+    margin-top: 100px;
+    position: relative;
+    top: 100px;
+
+    .footer {
+        width: 100%;
+        height: 142px;
+        border-top: 1px solid #8B8B8B;
+
+        div {
+            font-size: 20px;
+            width: 916px;
+            height: 51px;
+            margin-left: 200px;
+            margin-top: 20px;
+
+        }
+
+        .redes {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 68px;
+            margin-left: 1200px;
+            margin-top: -20px;
+
+            img {
+                width: 46px;
+                height: 46px;
+            }
+        }
+    }
+}

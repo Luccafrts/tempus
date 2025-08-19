@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+
+.logo {
+    position: relative;
+    top: -50px;
+    left: 45%;
+    height: 200px;
+    width: 200px;
+}
+
+
+.header {
+    width: 35%;
+    height: 40px;
+    position: relative;
+    left: 32%;
+    top: -70px;
+    border-top: 1px solid #8B8B8B;
+    border-bottom: 1px solid #8B8B8B;
+}
+
+
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 5px;
+}
+
+
+
+.navbar a {
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+a:hover {
+    color: #C48B21;
+    transition: .4s;
+}
+
+.fodasse {
+    color: #C48B21;
+}
+
+
+
+.carrinho {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #8B8B8B;
+    position: relative;
+    left: 67%;
+    top: -110px;
+}
+
+
+
+#pesquisa {
+    width: 450px;
+
+    input {
+        width: 450px;
+        height: 35px;
+        position: relative;
+        right: 550px;
+        top: 25px;
+
+    }
+
+    div {
+        margin-top: -10px;
+        margin-left: -100px;
+        width: 35px;
+        height: 35px;
+        border: 1px solid #8B8B8B;
+        border-left: 0;
+    }
+
+}
+
+
+
+#login {
+    width: 100px;
+    height: 40px;
+    position: relative;
+    left: 75%;
+    top: -150px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+}
+
+.div1 {
+    grid-row: span 2 / span 2;
+}
+
+a {
+    color: black;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+
+.registers {
+    font-family: 'Cabin', sans-serif;
+    color: black;
+    font-size: 17px;
+    position: relative;
+    text-decoration: none;
+    transition: 0.4s;
+    left: 74.7%;
+    top: -133px;
+}
+
+#fotoprincipal {
+    background-image: url(image_3.png);
+    background-color: rgb(0, 0, 0, 0.45);
+    background-blend-mode: multiply;
+    width: 1508px;
+    height: 508px;
+    position: relative;
+    left: 190px;
+    bottom: 60px;
+
+    .textoprincpal {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 408px;
+        height: 254px;
+        background-color: #D9D9D9;
+        position: relative;
+        left: 20px;
+        top: 20px;
+        opacity: 0.6;
+        gap: 20px;
+
+        span {
+            color: #000000;
+            font-size: 40px;
+            font-family: "Raleway", sans-serif;
+            font-weight: 400;
+
+        }
+    }
+}
+
+.mainmodels {
+    width: 826px;
+    height: 61px;
+    margin-left: 27%;
+    border-top: #8B8B8B 1px solid;
+    border-bottom: #8B8B8B 1px solid;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 300;
+}
+
+.produtos {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 103px;
+    margin-top: 50px;
+
+    a {
+        text-decoration: none;
+        font-weight: 500;
+        line-height: 0.8;
+        color: #000000;
+        font-size: 20px;
+
+    }
+
+    img {
+        width: 190px;
+        height: 286px;
+    }
+}
+
+footer {
+    width: 100%;
+    height: 142px;
+    background-color: #ffffff;
+    margin-top: 100px;
+
+    .footer {
+        width: 100%;
+        height: 142px;
+        border-top: 1px solid #8B8B8B;
+
+        div {
+            font-size: 20px;
+            width: 916px;
+            height: 51px;
+            margin-left: 200px;
+            margin-top: 20px;
+
+        }
+
+        .redes {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 68px;
+            margin-left: 1200px;
+            margin-top: -20px;
+
+            img {
+                width: 46px;
+                height: 46px;
+            }
+        }
+    }
+}
